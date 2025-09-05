@@ -1,0 +1,3 @@
+## Student score prediction model 
+This is a student detection model that predict the final score of students based on features like Gender,	EthnicGroup, ParentEduc,	LunchType,	TestPrep,	ParentMaritalStatus,	PracticeSport,	IsFirstChild,	NrSiblings,	TransportMeans,	WklyStudyHours,	MathScore,	ReadingScore,	WritingScore
+it is built in such a way that it can accept new data from the user and make predictons.
